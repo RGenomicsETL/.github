@@ -18,7 +18,7 @@ Signed DuckDB 2.0 native and WebAssembly builds are published in [`RGenomicsETL/
 | [ducksassy](https://github.com/RGenomicsETL/ducksassy) | Approximate string matching inside DuckDB via `sassy` | [duckdb-extensions](https://rgenomicsetl.github.io/duckdb-extensions/) |
 | [duckminibwa](https://github.com/RGenomicsETL/duckminibwa) | Native genomic read alignment inside DuckDB | [duckdb-extensions](https://rgenomicsetl.github.io/duckdb-extensions/) |
 | [DuckClinSemantics](https://github.com/RGenomicsETL/DuckClinSemantics) | Clinical variant semantics in DuckDB SQL | [duckdb-extensions](https://rgenomicsetl.github.io/duckdb-extensions/) |
-| [DuckClinVarbitration](https://github.com/RGenomicsETL/DuckClinVarbitration) | Stream official ClinVar VCV XML releases into relational DuckDB evidence tables | GitHub |
+| [DuckClinVarbitration](https://github.com/RGenomicsETL/DuckClinVarbitration) | Stream official ClinVar VCV XML releases into relational DuckDB evidence tables | [duckdb-extensions](https://rgenomicsetl.github.io/duckdb-extensions/) |
 
 ### R, Storage, Workflows & Agent Front Ends
 
