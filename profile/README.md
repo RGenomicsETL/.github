@@ -16,7 +16,6 @@ Signed DuckDB 2.0 native and WebAssembly builds are published in [`RGenomicsETL/
 | [DuckVEP](https://github.com/RGenomicsETL/DuckVEP) | Ensembl VEP 116 consequence, HGVS, `ejc50` NMD, regulatory, SV/breakend, native LOFTEE, and phased haplotype annotation + `COPY ... (FORMAT csq)` BGZF VCF export | `INSTALL duckvep FROM community;` · `Rduckvep` · [HF models](https://huggingface.co/datasets/RgenomicsETL/duckvep-models) |
 | [ducknng](https://github.com/RGenomicsETL/ducknng) | DuckDB binding to NNG scalability protocols, Arrow IPC RPC, and parallel HTTP fan-out | [duckdb-extensions](https://rgenomicsetl.github.io/duckdb-extensions/) |
 | [ducksassy](https://github.com/RGenomicsETL/ducksassy) | Approximate string matching inside DuckDB via `sassy` | [duckdb-extensions](https://rgenomicsetl.github.io/duckdb-extensions/) |
-| [duckminibwa](https://github.com/RGenomicsETL/duckminibwa) | Native genomic read alignment inside DuckDB | [duckdb-extensions](https://rgenomicsetl.github.io/duckdb-extensions/) |
 | [DuckClinSemantics](https://github.com/RGenomicsETL/DuckClinSemantics) | Clinical variant semantics in DuckDB SQL | [duckdb-extensions](https://rgenomicsetl.github.io/duckdb-extensions/) |
 | [DuckClinVarbitration](https://github.com/RGenomicsETL/DuckClinVarbitration) | Stream official ClinVar VCV XML releases into relational DuckDB evidence tables | [duckdb-extensions](https://rgenomicsetl.github.io/duckdb-extensions/) |
 
