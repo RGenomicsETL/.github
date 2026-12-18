@@ -27,7 +27,7 @@ Signed DuckDB 2.0 native and WebAssembly builds are published in [`RGenomicsETL/
 | [VariantLake](https://github.com/RGenomicsETL/VariantLake) · [VariantStory](https://github.com/RGenomicsETL/VariantStory) | Incremental cohort variant store and rare-disease case reanalysis on DuckDB and DuckLake |
 | [Rfmalloc](https://github.com/RGenomicsETL/Rfmalloc) · [Ropendal](https://github.com/RGenomicsETL/Ropendal) · [Rzarrs](https://github.com/RGenomicsETL/Rzarrs) | Out-of-core memory-mapped ALTREP arrays, OpenDAL filesystem access, and Zarr V3 for R |
 | [Rminibwa](https://github.com/RGenomicsETL/Rminibwa) · [Rdragmap](https://github.com/RGenomicsETL/Rdragmap) · [RBCFTools](https://github.com/RGenomicsETL/RBCFTools) · [RGlimpse2](https://github.com/RGenomicsETL/RGlimpse2) | Native R bindings for read alignment, HTS utilities, and low-pass imputation |
-| [tarshare](https://github.com/RGenomicsETL/tarshare) · [Rho](https://github.com/RGenomicsETL/Rho) | Durable `targets` results across hosts and an asynchronous agent runtime for R |
+| [tarshare](https://github.com/RGenomicsETL/tarshare) · [piknit](https://github.com/RGenomicsETL/piknit) | Durable `targets` results across hosts and Pi coding-agent integration for R and knitr |
 
 ### Benchmarks, Demos & Packages
 
